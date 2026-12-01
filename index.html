@@ -192,7 +192,7 @@
   #heat i[data-l="1"] { background: var(--h1); } #heat i[data-l="2"] { background: var(--h2); }
   #heat i[data-l="3"] { background: var(--h3); } #heat i[data-l="4"] { background: var(--h4); }
   #heat-info { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 8px; min-height: 20px; }
-  .honours { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+  .honours { margin-top: 18px; }
   .honour { display: flex; gap: 22px; align-items: center; }
   .honour .big { font-size: 50px; }
   .honour p { margin: 0; }
@@ -230,7 +230,6 @@
   }
   @media (max-width: 600px) {
     .pipeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .honours { grid-template-columns: 1fr; }
     kbd { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -287,9 +286,7 @@
         <button class="chip" type="button">rag</button>
         <button class="chip" type="button">privacy</button>
         <button class="chip" type="button">sqlite</button>
-        <button class="chip" type="button">react</button>
-        <button class="chip" type="button">chess</button>
-      </div>
+        <button class="chip" type="button">react</button>      </div>
     </div>
     <ul id="results" aria-live="polite"><li class="empty">Search needs JavaScript. Everything it covers is also on this page below.</li></ul>
     <div class="search-foot" id="meta">Keyword search over this page, run in your browser</div>
@@ -460,7 +457,7 @@
 <!-- PRACTICE -->
 <section id="practice">
   <div class="wrap">
-    <div class="head"><h2>Practice</h2><p>Problem solving, on the keyboard and on the board.</p></div>
+    <div class="head"><h2>Practice</h2><p>Problem solving on LeetCode and HackerRank.</p></div>
     <div class="practice">
       <div class="panel" id="leetcode" data-title="LeetCode: 327 problems solved" data-kind="Practice" data-keys="dsa data structures algorithms coding problems competitive python">
         <div class="big">327</div>
@@ -477,10 +474,6 @@
       </div>
     </div>
     <div class="honours">
-      <div class="panel honour" id="chess" data-title="1900 Elo chess player" data-kind="Achievement" data-keys="chess elo tournament winner strategy">
-        <div class="big" aria-hidden="true">♞</div>
-        <div><h3>1900 Elo on Chess.com</h3><p data-snippet>Won 1st place in intercollegiate chess tournaments against 200+ players.</p></div>
-      </div>
       <div class="panel honour" id="hackerrank" data-title="4-star HackerRank" data-kind="Achievement" data-keys="hackerrank python problem solving rating">
         <div class="big" aria-hidden="true">4★</div>
         <div><h3>HackerRank</h3><p data-snippet>4-star rating in both Problem Solving and Python.</p></div>
